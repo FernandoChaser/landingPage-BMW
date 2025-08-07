@@ -1,0 +1,97 @@
+body {
+    font-family: 'Roboto', sans-serif;
+}
+
+h1,
+h2 {
+    font-family: 'Pacifico', cursive;
+}
+
+.navbar {
+    background-color: #295264;
+}
+
+.navbar-brand {
+    color: #fff;
+}
+
+.nav-link {
+    color: #fff !important;
+}
+
+.nav-link.active {
+    background-color: #fff;
+    color: #000000 !important;
+}
+
+.hero-img {
+    max-width: 100%;
+    border-radius: 8px;
+}
+
+.info-text {
+    color: #fff;
+    margin-top: 1rem;
+}
+
+.carousel img {
+    object-fit: cover;
+    height: 500px;
+}
+
+@media (max-width: 768px) {
+    .carousel img {
+        height: 300px;
+    }
+}
+
+h3 {
+    color: #fff;
+    margin-top: 1rem;
+    font-family: pacifico, cursive;
+}
+
+.list-unstyled {
+    color: #fff;
+    padding-left: 0;
+}
+
+#eventos {
+    background-color: #212529;
+    padding: 2rem;
+    border-radius: 8px;
+}
+
+#modelo-bmw {
+    background-color: #212529 !important;
+    color: #fff;
+}
+
+
+
+#eventos,
+h2,h3 {
+    color: #fff;
+}
+
+
+
+.section-title {
+    margin-bottom: 32px;
+}
+
+.autoban {
+    color: #fff;
+}
+
+footer {
+    background-color: #295264;
+    color: white;
+    padding: 10px 0;
+    position: relative;
+    bottom: 0;
+    width: 100%;
+}   
+
+
+

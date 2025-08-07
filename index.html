@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Concessionária BMW</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Pacifico&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="main.css" />
+</head>
+
+<body>
+    
+    <header class="navbar navbar-expand-lg sticky-top p-4">
+        <div class="container">
+            <h1 class="navbar-brand m-0">BMW Vale Motors</h1>
+            <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu-navegacao">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <nav class="navbar-collapse collapse justify-content-end" id="menu-navegacao">
+                <ul class="nav nav-pills d-block d-md-flex">
+                    <li class="nav-item fw-bold">
+                        <a href="#sobre-a-loja" class="nav-link active"><i class="bi bi-house-door me-1"></i> Início</a>
+                    </li>
+                    <li class="nav-item fw-bold">
+                        <a href="#eventos" class="nav-link"><i class="bi bi-calendar-check me-1"></i> Test Drive</a>
+                    </li>
+                    <li class="nav-item fw-bold">
+                        <a href="#modelo-bmw" class="nav-link"><i class="bi bi-card-text me-1"></i> Modelos</a>
+                    </li>
+                    
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    
+    
+    <div data-bs-spy="scroll" data-bs="cabecalho">
+        <section id="sobre-a-loja" class="py-5 bg-dark">
+            <div class="container">
+                <div id="carouselBMW" class="carousel slide mx-auto mb-5" data-bs-ride="carousel"
+                    style="max-width: 960px;">
+
+                    <!-- indicador do caousel  -->
+                    <div class="carousel-indicators">
+                        <button type="button" data-bs-target="#carouselBMW" data-bs-slide-to="0" class="active"
+                            aria-current="true" aria-label="Slide 1"></button>
+                        <button type="button" data-bs-target="#carouselBMW" data-bs-slide-to="1"
+                            aria-label="Slide 2"></button>
+                        <button type="button" data-bs-target="#carouselBMW" data-bs-slide-to="2"
+                            aria-label="Slide 3"></button>
+                    </div>
+
+                    <!-- slide do carousel -->
+                    <div class="carousel-inner">
+                        <div class="carousel-item active" data-bs-interval="3000">
+                            <img src="./slide/1920x1080-bmw-ag9q3kcyq5xriuwh.jpg" class="d-block w-100 rounded"
+                                alt="BMW Preto Fosco">
+                        </div>
+                        <div class="carousel-item" data-bs-interval="3000">
+                            <img src="./slide/1920x1080-bmw-k0xts3zggbjkvdg2.jpg" class="d-block w-100 rounded"
+                                alt="BMW E36 Clássica">
+                        </div>
+                        <div class="carousel-item" data-bs-interval="3000">
+                            <img src="./slide/1920x1080-bmw-o1i549vpguoujavu.jpg" class="d-block w-100 rounded"
+                                alt="BMW Verde Esmeralda">
+                        </div>
+                    </div>
+
+                    <!-- controle -->
+                    <button class="carousel-control-prev" type="button" data-bs-target="#carouselBMW"
+                        data-bs-slide="prev">
+                        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                        <span class="visually-hidden">Anterior</span>
+                    </button>
+                    <button class="carousel-control-next" type="button" data-bs-target="#carouselBMW"
+                        data-bs-slide="next">
+                        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                        <span class="visually-hidden">Próximo</span>
+                    </button>
+                </div>
+
+                <!-- seção da loja -->
+                <div class="row align-items-center">
+                    <div class="col-md-6 mb-4 mb-md-0">
+                        <img src="./slide/bmw.png" alt="Loja BMW" class="hero-img shadow">
+                    </div>
+                    <div class="col-md-6">
+                        <h2 class="text-white mb-3">Concessionária Oficial BMW</h2>
+                        <p class="info-text">Descubra os modelos mais icônicos da BMW com tecnologia, design e
+                            performance
+                            de ponta. Agende um test drive e venha viver a experiência premium que só a BMW oferece.</p>
+                        <a href="#" class="btn btn-light mt-3 fw-bold">
+                            <i class="bi bi-bag-heart-fill"></i>
+                            Agendar Test Drive
+                        </a>
+                        <p></p>
+                        <h3>Sobre a Pista</h3>
+                        <p class="autoban"> A pista mais famosa da Alemanha! Nürburgring Nordschleife, conhecida como “Inferno Verde”. Localizada na região de Eifel, possui cerca de 20,8 km de extensão e mais de 150 curvas desafiadoras. É utilizada por montadoras do mundo todo para testar desempenho, durabilidade e estabilidade de seus veículos. O traçado combina retas de alta velocidade com trechos técnicos e mudanças de elevação. Sua fama vem tanto da dificuldade extrema quanto da tradição histórica no automobilismo. </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="eventos" class="pt-5 pb-5">
+            <div class="container">
+                <div class="row">
+                    <h2 class="section-title text-center">Carros disponiveis</h2>
+                </div>
+                <div class="row">
+                    <div class="col-md-4">
+                        <img src="./slide/e36.jpg" alt="bmw e36" class="d-block w-100 rounded">
+                        <h3 class="section-title">
+                            <i class="bi bi-arrow-through-heart-fill"></i>
+                            BMW E36
+                        </h3>
+                        <p> Lorem ipsum dolor sit amet consectetur, adipisicing elit. Vero laborum, id porro nam quas
+                            sit a! Natus accusamus incidunt voluptatem ipsum dolorum! Hic adipisci minus, pariatur
+                            voluptatum magni soluta consequuntur? </p>
+                    </div>
+                    <div class="col-md-4">
+                        <img src="./slide/g80.jpg" alt="bmw G80" class="d-block w-100 rounded">
+                        <h3 class="section-title">
+                            <i class="bi bi-emoji-heart-eyes"></i>
+                            BMW G80
+                        </h3>
+                        <p> Lorem ipsum dolor sit amet consectetur, adipisicing elit. Vero laborum, id porro nam quas
+                            sit a! Natus accusamus incidunt voluptatem ipsum dolorum! Hic adipisci minus, pariatur
+                            voluptatum magni soluta consequuntur? </p>
+                    </div>
+                    <div class="col-md-4">
+                        <img src="./slide/ChatGPT Image 7 de ago. de 2025, 16_53_46.png" alt="bmw e36"
+                            class="d-block w-100 rounded">
+                        <h3 class="section-title">
+                            <i class="bi bi-hearts"></i>
+                            BMW E30
+                        </h3>
+                        <p> Lorem ipsum dolor sit amet consectetur, adipisicing elit. Vero laborum, id porro nam quas
+                            sit a! Natus accusamus incidunt voluptatem ipsum dolorum! Hic adipisci minus, pariatur
+                            voluptatum magni soluta consequuntur? </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="modelo-bmw" class="py-5 bg-light">
+            <div class="container">
+                <h2 class="text-center fw-bold mb-4 text-primary">Modelos BMW Disponíveis</h2>
+                <div class="row">
+                    <!-- menu lateralDireito -->
+                    <aside class="col-md-2 mb-3">
+                        <div class="nav flex-column nav-pills gap-2" id="v-pills-tab" role="tablist"
+                            aria-orientation="vertical">
+                            <button class="nav-link active" id="v-pills-suv-tab" data-bs-toggle="pill"
+                                data-bs-target="#v-pills-suv" type="button" role="tab" aria-controls="v-pills-suv"
+                                aria-selected="true">SUVs
+                            </button>
+
+                            <button class="nav-link" id="v-pills-sedan-tab" data-bs-toggle="pill"
+                                data-bs-target="#v-pills-sedan" type="button" role="tab" aria-controls="v-pills-sedan"
+                                aria-selected="false">Sedan
+                            </button>
+                                
+                            <button class="nav-link" id="v-pills-hatch-tab" data-bs-toggle="pill"
+                                data-bs-target="#v-pills-hatch" type="button" role="tab" aria-controls="v-pills-hatch"
+                                aria-selected="false">Eletrico
+                            </button>
+
+                            <button class="nav-link" id="v-pills-blindada-tab" data-bs-toggle="pill"
+                                data-bs-target="#v-pills-blindada" type="button" role="tab"
+                                aria-controls="v-pills-blindada" aria-selected="false">Blindada
+                            </button>
+
+                        </div>
+                    </aside>
+                    <!-- cconteudo -->
+                    <div class="col-md-10">
+                        <div class="tab-content" id="v-pills-tabContent">
+                            <!-- suv -->
+                            <div class="tab-pane fade show active" id="v-pills-suv" role="tabpanel"
+                                aria-labelledby="v-pills-suv-tab">
+                                <div class="row g-4">
+                                    <div class="col-md-4">
+                                        <div class="card shadow-sm h-100">
+                                            <img src="https://www.bmw.com.br/content/dam/bmw/common/all-models/m-series/x7-m60i/2022/navigation/bmw-x-series-x7-m60i-modellfinder.png/jcr:content/renditions/cq5dam.resized.img.585.low.time1649764340453.png"
+                                                class="card-img-top" alt="BMW X1">
+                                            <div class="card-body">
+                                                <h5 class="card-title">BMW X1</h5>
+                                                <p class="card-text">SUV compacto com design elegante e desempenho
+                                                    esportivo.</p>
+                                                <a href="#" class="btn btn-primary">Saiba mais</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-4">
+                                        <div class="card shadow-sm h-100">
+                                            <img src="https://www.bmw.com.br/content/dam/bmw/common/all-models/i-series/iX1/2022/Navigation/bmw-xseries-iX1-modellfinder.png/jcr:content/renditions/cq5dam.resized.img.585.low.time1695990294729.png"
+                                                class="card-img-top" alt="BMW X5">
+                                            <div class="card-body">
+                                                <h5 class="card-title">BMW X5</h5>
+                                                <p class="card-text">SUV de luxo com espaço, tecnologia e potência
+                                                    excepcionais.</p>
+                                                <a href="#" class="btn btn-primary">Saiba mais</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-4">
+                                        <div class="card shadow-sm h-100">
+                                            <img src="https://www.bmw.com.br/content/dam/bmw/common/all-models/i-series/iX2/Navigation/bmw-x-series-ix2-xDrive30-modelfinder.png/jcr:content/renditions/cq5dam.resized.img.585.low.time1696855905734.png"
+                                                class="card-img-top" alt="BMW X5">
+                                            <div class="card-body">
+                                                <h5 class="card-title">BMW X5</h5>
+                                                <p class="card-text">SUV de luxo com espaço, tecnologia e potência
+                                                    excepcionais.</p>
+                                                <a href="#" class="btn btn-primary">Saiba mais</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- sedan -->
+                            <div class="tab-pane fade" id="v-pills-sedan" role="tabpanel"
+                                aria-labelledby="v-pills-sedan-tab">
+                                <div class="row g-4">
+                                    <div class="col-md-4">
+                                        <div class="card shadow-sm h-100">
+                                            <img src="https://prod.cosy.bmw.cloud/bmwweb/cosySec?COSY-EU-100-7331RYechZ7dyKBJHS9HZTn7C5lk5utNCgpn4sxgeb7UrOjJE471OREHswTlB9%25UHNMClix2t5JUABN745UXgtUDpdvxKM4btviEWNR9ms7DPoxn2aKdnfSLNNF1c9Jrt3RjhYzDZ7lXw1pC4L9Q48E5lkboML4aAMTQLx19mRiPox1qjn3DXYuImYzOSLbDOPcLhD0RC65fwVRUgChCnL5GvloMD%25gp2XHhzKv6jQ%25oph2YDafHLojmqn1%25JNDyLOExVuqTJIs8fzL3uBrU26JdSeZGjNuzVMRpzeSkNh5uqyVA0ogSLkNF4HvVF30Kc%252Nd44Wxfj0yucP81D4QAxbUEqctp89GsLxgNUiprJ8mhGw6ZuUAGptYRSD3w67m5Vq79YCygNLc3mlTv0JnvyX324uOXTQdjcSmw3azDxKGCdnkq8WZHzOALUPR5kIFJGbPSABKup9C1FeWS6i1SKMPVY1wOWhbNmEpPPo90ysIIbHi4TrD99%25wc3ZyLifG8u0cxoBHWpQTLcO2kvfMhoId4ly5oszKu0wsPoxvqkZdqfPHO7"
+                                                class="card-img-top" alt="BMW X1">
+                                            <div class="card-body">
+                                                <h5 class="card-title">BMW X1</h5>
+                                                <p class="card-text">SUV compacto com design elegante e desempenho
+                                                    esportivo.</p>
+                                                <a href="#" class="btn btn-primary">Saiba mais</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-4">
+                                        <div class="card shadow-sm h-100">
+                                            <img src="https://prod.cosy.bmw.cloud/bmwweb/cosySec?COSY-EU-100-7331RYechZ7dyKBJHS9HZTn7C5lk5zcDJgpn4sxgeb7UrOjJE471OREHswTlB9%25UHNMClix2t5JUABN745UXgtUDpdvxKM4btviEWNR9mK2PPoxn2aKdnfSLNNF1c9Jrt3RjhYzDZ7lXw1pC4L9Q48E5lkboML4aAMTQLx19mRiPox1qjn3DXYuImYzOSLbDOPcLhD0RC65fwVRUgChCWX5GvlolZGgp2XHXILv6jQ%25oEp2YDafHJEjmqn1%25FbDyLOEfm%25qTJIs1SfL3uBrEVBJdSeZsN7uzVMRr08SkNh56x4VA0ogYZWNF4HvmJx0Kc%252yKH4WxfjTWgcP81D3sOxbUEqcYX89GsLx0bUiprJ8iKGw6ZuUw4ptYRSGtH67m5Vp4EYCygN69mmlTv0YWUyX324mPlTQdjcyHp3azDxT%25odnkq83tuzOALUdn%25kIFJGz7XABKupkCjFeWS6AlFKMPVYF9dWhbNmUhIPo90yGChbHi4Tpzt9%25wc36sciftxdYrfw178zmZetECUkyiL7slGATwoCrXpF3fSlZQ6KIBXXRaYWBoZQ5nmPejmagOybMDCnvIT9hqxO2B3ioUVIjedwHGpBDMzt%25HAeqhk7f4UMLoAC1HchJHFlE5xou%25KXs17HSfWQxCD%25V1Pa8lffNEbnUBJ10s9OGJJE4riIpzsscZwB67WrxRteRoVZ857M56WRUgChgYZ5GvlovMWgp2XH23ov6jQ%25jvh2YDafDEZjmqn1qLFDyLOELJBqTJIsJyNL3uBruTtJdSeZS3duzVMRVbcSkNh5N9RVA0ogK6wNF4HvWnA0KEfIhH%25kTAus0yP%25mlDCKdzky2oU5tkbjJIh4bSk%25CaDi2aKSAmx"
+                                                class="card-img-top" alt="BMW X5">
+                                            <div class="card-body">
+                                                <h5 class="card-title">BMW X5</h5>
+                                                <p class="card-text">SUV de luxo com espaço, tecnologia e potência
+                                                    excepcionais.</p>
+                                                <a href="#" class="btn btn-primary">Saiba mais</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                            </div>
+                            <!-- eletricos -->
+                            <div class="tab-pane fade" id="v-pills-hatch" role="tabpanel"
+                                aria-labelledby="v-pills-hatch-tab">
+                                <div class="row g-4">
+                                    <div class="col-md-4">
+                                        <div class="card shadow-sm h-100">
+                                            <img src="./slide/eletric 1.png"
+                                                class="card-img-top" alt="BMW X1">
+                                            <div class="card-body">
+                                                <h5 class="card-title">BMW X1</h5>
+                                                <p class="card-text">SUV compacto com design elegante e desempenho
+                                                    esportivo.</p>
+                                                <a href="#" class="btn btn-primary">Saiba mais</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-4">
+                                        <div class="card shadow-sm h-100">
+                                            <img src="./slide/eletric 2.png"
+                                                class="card-img-top" alt="BMW X5">
+                                            <div class="card-body">
+                                                <h5 class="card-title">BMW X5</h5>
+                                                <p class="card-text">SUV de luxo com espaço, tecnologia e potência
+                                                    excepcionais.</p>
+                                                <a href="#" class="btn btn-primary">Saiba mais</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- blindadas -->
+                            <div class="tab-pane fade" id="v-pills-blindada" role="tabpanel"
+                                aria-labelledby="v-pills-blindada-tab">
+                                <div class="alert alert-info">Modelos Blindados em breve!</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+
+    
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+<footer class="text-center ">
+
+    <p class="mb-0">Siga-nos nas redes sociais: <i class="bi bi-instagram"></i> fernando.chaser  </p>
+    &copy; 2025 BMW Vale Motors. Todos os direitos reservados. 
+</footer>
+
+
+
+</html>
